@@ -39,4 +39,3 @@ This player guide covers party spell visualization in the Spell Book module for 
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

@@ -39,4 +39,3 @@ This player guide covers filter configuration in the Spell Book module for Found
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

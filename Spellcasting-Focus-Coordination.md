@@ -39,4 +39,3 @@ This player guide covers spellcasting focus coordination in the Spell Book modul
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

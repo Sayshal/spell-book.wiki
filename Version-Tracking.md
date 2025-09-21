@@ -39,4 +39,3 @@ This GM guide covers version tracking in the Spell Book module for FoundryVTT.
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

@@ -39,4 +39,3 @@ This GM guide covers party spell analysis in the Spell Book module for FoundryVT
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

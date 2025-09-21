@@ -39,4 +39,3 @@ This player guide covers spell comparison tools in the Spell Book module for Fou
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

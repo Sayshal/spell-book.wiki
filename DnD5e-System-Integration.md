@@ -39,4 +39,3 @@ This page covers dnd5e system integration in the Spell Book module for FoundryVT
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

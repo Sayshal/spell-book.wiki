@@ -39,4 +39,3 @@ This page covers feature requests in the Spell Book module for FoundryVTT.
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

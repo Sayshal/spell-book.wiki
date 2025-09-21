@@ -39,4 +39,3 @@ This page covers party synergy analysis in the Spell Book module for FoundryVTT.
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

@@ -39,4 +39,3 @@ This GM guide covers custom spell lists in the Spell Book module for FoundryVTT.
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

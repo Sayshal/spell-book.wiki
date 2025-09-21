@@ -39,4 +39,3 @@ This player guide covers party mode in the Spell Book module for FoundryVTT.
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

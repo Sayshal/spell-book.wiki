@@ -39,4 +39,3 @@ This player guide covers usage analytics in the Spell Book module for FoundryVTT
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

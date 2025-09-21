@@ -39,4 +39,3 @@ This page covers spell learning automation in the Spell Book module for FoundryV
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

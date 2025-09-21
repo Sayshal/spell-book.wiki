@@ -39,4 +39,3 @@ This player guide covers rule set support in the Spell Book module for FoundryVT
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

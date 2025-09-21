@@ -39,4 +39,3 @@ This page covers spell preparation calculations in the Spell Book module for Fou
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

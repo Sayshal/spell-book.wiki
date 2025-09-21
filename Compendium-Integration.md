@@ -39,4 +39,3 @@ This GM guide covers compendium integration in the Spell Book module for Foundry
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

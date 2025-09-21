@@ -39,4 +39,3 @@ This player guide covers wizard spellbook management in the Spell Book module fo
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

@@ -39,4 +39,3 @@ This player guide covers favorites and notes in the Spell Book module for Foundr
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

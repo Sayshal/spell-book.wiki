@@ -39,4 +39,3 @@ This page covers player quick start in the Spell Book module for FoundryVTT.
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

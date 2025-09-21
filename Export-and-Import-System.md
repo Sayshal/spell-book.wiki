@@ -39,4 +39,3 @@ This page covers export and import system in the Spell Book module for FoundryVT
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

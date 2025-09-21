@@ -39,4 +39,3 @@ This player guide covers spell filtering and search in the Spell Book module for
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

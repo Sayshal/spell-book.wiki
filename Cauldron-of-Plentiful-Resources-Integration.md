@@ -39,4 +39,3 @@ This page covers cauldron of plentiful resources integration in the Spell Book m
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

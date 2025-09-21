@@ -39,4 +39,3 @@ This GM guide covers preparation limits and bonuses in the Spell Book module for
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

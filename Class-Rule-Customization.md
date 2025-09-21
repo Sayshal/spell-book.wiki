@@ -39,4 +39,3 @@ This GM guide covers class rule customization in the Spell Book module for Found
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

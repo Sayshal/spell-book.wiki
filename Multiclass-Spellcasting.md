@@ -39,4 +39,3 @@ This player guide covers multiclass spellcasting in the Spell Book module for Fo
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

@@ -39,4 +39,3 @@ This player guide covers user data tracking in the Spell Book module for Foundry
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

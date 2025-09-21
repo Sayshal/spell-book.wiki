@@ -39,4 +39,3 @@ This page covers third party module compatibility in the Spell Book module for F
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

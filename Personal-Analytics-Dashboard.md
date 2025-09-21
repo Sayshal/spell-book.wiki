@@ -39,4 +39,3 @@ This player guide covers personal analytics dashboard in the Spell Book module f
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

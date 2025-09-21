@@ -39,4 +39,3 @@ This page covers user data journaling in the Spell Book module for FoundryVTT.
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

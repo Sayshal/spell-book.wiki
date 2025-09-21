@@ -39,4 +39,3 @@ This player guide covers class specific tabs in the Spell Book module for Foundr
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

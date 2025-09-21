@@ -39,4 +39,3 @@ This GM guide covers subclass spell management in the Spell Book module for Foun
 ## Related Pages
 
 *Links to related documentation coming soon...*
-

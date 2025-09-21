@@ -39,4 +39,3 @@ This GM guide covers gm analytics dashboard in the Spell Book module for Foundry
 ## Related Pages
 
 *Links to related documentation coming soon...*
-
