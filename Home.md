@@ -18,6 +18,7 @@ Welcome to the comprehensive documentation for **Spell Book**, the ultimate D&D 
 ## Player Documentation
 
 ### Core Features
+
 - **[Player Spell Book Interface](Player-Spell-Book-Interface)** - Main spell management interface walkthrough
 - **[Spell Preparation System](Spell-Preparation-System)** - Understanding preparation mechanics and limits
 - **[Multiclass Spellcasting](Multiclass-Spellcasting)** - Managing multiple spellcasting classes
@@ -25,6 +26,7 @@ Welcome to the comprehensive documentation for **Spell Book**, the ultimate D&D 
 - **[Rule Set Support](Rule-Set-Support)** - 2014 Legacy vs 2024 Modern rules
 
 ### Advanced Player Features
+
 - **[Wizard Spellbook Management](Wizard-Spellbook-Management)** - Personal spellbook, learning, and copying spells
 - **[Cantrip Management](Cantrip-Management)** - Cantrip swapping and level-up rules
 - **[Spell Filtering and Search](Spell-Filtering-and-Search)** - Advanced filtering system and customization
@@ -34,11 +36,13 @@ Welcome to the comprehensive documentation for **Spell Book**, the ultimate D&D 
 - **[Filter Configuration](Filter-Configuration)** - Customizing available filters and display options
 
 ### Analytics and Tracking
+
 - **[Personal Analytics Dashboard](Personal-Analytics-Dashboard)** - Individual spell usage statistics
 - **[User Data Tracking](User-Data-Tracking)** - How spell data is collected and stored
 - **[Usage Analytics](Usage-Analytics)** - Understanding spell usage patterns and trends
 
 ### Party Coordination
+
 - **[Party Mode](Party-Mode)** - Collaborative spell coordination with party members
 - **[Party Spell Visualization](Party-Spell-Visualization)** - Viewing party member prepared spells
 - **[Spellcasting Focus Coordination](Spellcasting-Focus-Coordination)** - Managing party spellcasting focus distribution
@@ -48,18 +52,21 @@ Welcome to the comprehensive documentation for **Spell Book**, the ultimate D&D 
 ## GM Documentation
 
 ### Core GM Tools
+
 - **[Spell List Manager](Spell-List-Manager)** - Creating and editing custom spell lists
 - **[Custom Spell Lists](Custom-Spell-Lists)** - Building homebrew and modified spell lists
 - **[Compendium Integration](Compendium-Integration)** - Working with spell compendiums and sources
 - **[Player Spellbook Access](Player-Spellbook-Access)** - Viewing and managing player spellbooks
 
 ### Rule Enforcement and Configuration
+
 - **[Rule Enforcement Options](Rule-Enforcement-Options)** - Unenforced, Notify GM, and Enforced modes
 - **[Class Rule Customization](Class-Rule-Customization)** - Per-class spellcasting rule overrides
 - **[Preparation Limits and Bonuses](Preparation-Limits-and-Bonuses)** - Adjusting spell preparation calculations
 - **[Spell Swapping Rules](Spell-Swapping-Rules)** - Configuring when and how spells can be changed
 
 ### Advanced GM Features
+
 - **[Subclass Spell Management](Subclass-Spell-Management)** - Managing subclass-specific spell lists
 - **[Party Spell Analysis](Party-Spell-Analysis)** - Comprehensive party spellcasting coordination tools
 - **[GM Analytics Dashboard](GM-Analytics-Dashboard)** - Cross-player spell usage statistics
@@ -71,11 +78,13 @@ Welcome to the comprehensive documentation for **Spell Book**, the ultimate D&D 
 ## Integration and Compatibility
 
 ### System Integration
+
 - **[DnD5e System Integration](DnD5e-System-Integration)** - Native D&D 5e system features
 - **[Tidy5e Sheet Integration](Tidy5e-Sheet-Integration)** - Enhanced Tidy5e character sheet support
 - **[Long Rest Integration](Long-Rest-Integration)** - Automatic spell swapping during rests
 
 ### Module Compatibility
+
 - **[Cauldron of Plentiful Resources](Cauldron-of-Plentiful-Resources-Integration)** - CPR automation compatibility
 - **[Third-Party Module Compatibility](Third-Party-Module-Compatibility)** - Working with other popular modules
 - **[API Integration](API-Integration)** - Developer hooks and integration points
@@ -85,18 +94,21 @@ Welcome to the comprehensive documentation for **Spell Book**, the ultimate D&D 
 ## Technical Documentation
 
 ### Data Management
+
 - **[Spell Data Structure](Spell-Data-Structure)** - Understanding how spell data is stored
 - **[User Data Journaling](User-Data-Journaling)** - Persistent user data storage system
 - **[Export and Import System](Export-and-Import-System)** - Data backup and transfer functionality
 - **[Flag System](Flag-System)** - Actor and item flag management
 
 ### Customization
+
 - **[Display Customization](Display-Customization)** - Customizing spell display elements
 - **[UI Customization](UI-Customization)** - Interface appearance and behavior options
 - **[Localization Support](Localization-Support)** - Multi-language support and translation
 - **[Theme Integration](Theme-Integration)** - Working with custom FoundryVTT themes
 
 ### Performance and Optimization
+
 - **[Performance Optimization](Performance-Optimization)** - Best practices for large spell collections
 - **[Cache Management](Cache-Management)** - Understanding spell data caching
 - **[Memory Management](Memory-Management)** - Optimizing memory usage with large parties
@@ -106,18 +118,21 @@ Welcome to the comprehensive documentation for **Spell Book**, the ultimate D&D 
 ## Advanced Features
 
 ### Automation and Workflows
+
 - **[Spell Learning Automation](Spell-Learning-Automation)** - Automated wizard spell learning workflows
 - **[Preparation Validation](Preparation-Validation)** - Automatic rule enforcement and validation
 - **[Context Tracking](Context-Tracking)** - Combat vs exploration usage tracking
 - **[Activity Monitoring](Activity-Monitoring)** - Real-time spell usage monitoring
 
 ### Analytics and Reporting
+
 - **[Usage Pattern Analysis](Usage-Pattern-Analysis)** - Identifying spell usage trends
 - **[Party Synergy Analysis](Party-Synergy-Analysis)** - Optimizing party spell coordination
 - **[Recommendation System](Recommendation-System)** - Automated spell preparation suggestions
 - **[Statistical Reporting](Statistical-Reporting)** - Comprehensive usage reports
 
 ### Specialized Tools
+
 - **[Scroll Scanner](Scroll-Scanner)** - Detecting and managing spell scrolls
 - **[Spell Comparison Matrix](Spell-Comparison-Matrix)** - Advanced spell comparison tools
 - **[Loadout Management](Loadout-Management)** - Managing multiple spell configurations
@@ -128,12 +143,14 @@ Welcome to the comprehensive documentation for **Spell Book**, the ultimate D&D 
 ## Developer Resources
 
 ### Extension and Modification
+
 - **[Module Architecture](Module-Architecture)** - Understanding the codebase structure
 - **[API Reference](API-Reference)** - Public API for third-party integration
 - **[Hook System](Hook-System)** - Available hooks for extension
 - **[Custom Spell Creation](Custom-Spell-Creation)** - Creating new spells programmatically
 
 ### Contributing
+
 - **[Contributing Guidelines](Contributing-Guidelines)** - How to contribute to the project
 - **[Development Setup](Development-Setup)** - Setting up a development environment
 - **[Testing Framework](Testing-Framework)** - Running and writing tests
@@ -144,12 +161,14 @@ Welcome to the comprehensive documentation for **Spell Book**, the ultimate D&D 
 ## Reference Materials
 
 ### Quick Reference
+
 - **[Hotkey Reference](Hotkey-Reference)** - Keyboard shortcuts and quick actions
 - **[Icon Reference](Icon-Reference)** - Understanding interface icons and indicators
 - **[Status Indicators](Status-Indicators)** - Spell preparation and status meanings
 - **[Localization Keys](Localization-Keys)** - Complete list of translatable strings
 
 ### Appendices
+
 - **[Class Default Rules](Class-Default-Rules)** - PHB-accurate default rules per class
 - **[Spell Preparation Calculations](Spell-Preparation-Calculations)** - How limits are calculated
 - **[Version History](Version-History)** - Feature additions and changes by version
