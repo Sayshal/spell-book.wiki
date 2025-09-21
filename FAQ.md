@@ -40,14 +40,3 @@ This page covers faq in the Spell Book module for FoundryVTT.
 
 *Links to related documentation coming soon...*
 
----
-
-**Need Help?**
-
-- Join our [Discord Community](https://discord.gg/PzzUwU9gdz)
-- Report issues on [GitHub](https://github.com/Sayshal/spell-book/issues)
-- Check the [FAQ](FAQ) for common questions
-
----
-
-*Last updated: September 2025 | Category: Community and Support*

@@ -40,14 +40,3 @@ This page covers cauldron of plentiful resources integration in the Spell Book m
 
 *Links to related documentation coming soon...*
 
----
-
-**Need Help?**
-
-- Join our [Discord Community](https://discord.gg/PzzUwU9gdz)
-- Report issues on [GitHub](https://github.com/Sayshal/spell-book/issues)
-- Check the [FAQ](FAQ) for common questions
-
----
-
-*Last updated: September 2025 | Category: Integration - Module Compatibility*
